@@ -1,0 +1,6 @@
+insightface
+onnxruntime
+gradio
+moviepy
+opencv-python
+onnx

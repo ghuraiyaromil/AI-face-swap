@@ -1,0 +1,25 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# Deep Learning Models (too large for GH)
+*.onnx
+*.zip
+*.pt
+*.pth
+buffalo_l/
+.insightface/
+
+# Test Media Files
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.avi
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
